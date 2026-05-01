@@ -54,11 +54,11 @@ quality, and client trends. This project leverages Python (Jupyter Notebooks) fo
    - Payment and outstanding analysis
   
 ## 📸 Dashboard Preview
-![Dashboard Overview](Recruitment Overview & Efficiency Page.png)
+![Dashboard Overview](https://github.com/Soundharya09/Recruitment-Performance-Analytics-Dashboard/blob/master/Recruitment%20Overview%20%26%20Efficiency%20Page.png)
 
-![Role Demand & Candidate Quality](Role Demand & Candidate Quality Page.png)
+![Role Demand & Candidate Quality](https://github.com/Soundharya09/Recruitment-Performance-Analytics-Dashboard/blob/master/Role%20Demand%20%26%20Candidate%20Quality%20Page.png)
 
-![Client & Industry Insights](Client & Industry Insights Page.png)
+![Client & Industry Insights](https://github.com/Soundharya09/Recruitment-Performance-Analytics-Dashboard/blob/master/Client%20%26%20Industry%20Insights%20Page.png)
 
 ## 🧠 Key Learnings
 - Data preprocessing and transformation at scale
